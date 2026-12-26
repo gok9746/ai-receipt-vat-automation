@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Architecture: Gmail receipts, n8n workflow, local Ollama vision model, JavaScript validation, Google Sheets">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#0F766E"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="340" fill="#FFF8EC"/>
+  <text x="600" y="52" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#14332F">Restaurant VAT Automation — Data Flow</text>
+
+  <g font-family="Verdana, Geneva, sans-serif" text-anchor="middle">
+    <rect x="30" y="120" width="190" height="110" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+    <text x="125" y="162" font-size="20" font-weight="bold" fill="#14332F">Gmail</text>
+    <text x="125" y="190" font-size="15" fill="#5B4A3A">receipt</text>
+    <text x="125" y="210" font-size="15" fill="#5B4A3A">attachments</text>
+
+    <rect x="270" y="120" width="190" height="110" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+    <text x="365" y="162" font-size="20" font-weight="bold" fill="#14332F">n8n</text>
+    <text x="365" y="190" font-size="15" fill="#5B4A3A">workflow</text>
+    <text x="365" y="210" font-size="15" fill="#5B4A3A">orchestration</text>
+
+    <rect x="510" y="105" width="220" height="140" rx="14" fill="#0F766E"/>
+    <text x="620" y="148" font-size="20" font-weight="bold" fill="#FFFFFF">Ollama · Qwen3-VL</text>
+    <text x="620" y="176" font-size="15" fill="#D7F0EC">local vision model</text>
+    <text x="620" y="198" font-size="15" fill="#D7F0EC">receipt image → JSON</text>
+    <text x="620" y="224" font-size="13" fill="#FDEBD3">processed on local hardware</text>
+
+    <rect x="780" y="120" width="190" height="110" rx="14" fill="#FFFFFF" stroke="#F97316" stroke-width="2"/>
+    <text x="875" y="162" font-size="20" font-weight="bold" fill="#14332F">JavaScript</text>
+    <text x="875" y="190" font-size="15" fill="#5B4A3A">maths validation</text>
+    <text x="875" y="210" font-size="15" fill="#5B4A3A">discrepancy flags</text>
+
+    <rect x="1010" y="120" width="165" height="110" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+    <text x="1092" y="162" font-size="20" font-weight="bold" fill="#14332F">Sheets</text>
+    <text x="1092" y="190" font-size="15" fill="#5B4A3A">validated rows</text>
+    <text x="1092" y="210" font-size="15" fill="#5B4A3A">for VAT reporting</text>
+  </g>
+
+  <g stroke="#0F766E" stroke-width="3">
+    <line x1="222" y1="175" x2="264" y2="175" marker-end="url(#arrow)"/>
+    <line x1="462" y1="175" x2="504" y2="175" marker-end="url(#arrow)"/>
+    <line x1="732" y1="175" x2="774" y2="175" marker-end="url(#arrow)"/>
+    <line x1="972" y1="175" x2="1004" y2="175" marker-end="url(#arrow)"/>
+  </g>
+
+  <text x="600" y="305" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="16" fill="#5B4A3A">Receipt images stay on local hardware · only validated structured data is recorded in Google Sheets</text>
+</svg>
