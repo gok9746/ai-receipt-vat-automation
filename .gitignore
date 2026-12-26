@@ -1,0 +1,30 @@
+# Secrets and credentials — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+token*.json
+service-account*.json
+
+# n8n local data and unsanitised exports
+.n8n/
+workflows/*unsanitised*
+workflows/*raw*
+
+# Real business data
+receipts/
+invoices/
+*.xlsx
+!reports/sample-financial-report.xlsx
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
