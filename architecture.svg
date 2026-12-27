@@ -42,5 +42,5 @@
     <line x1="972" y1="175" x2="1004" y2="175" marker-end="url(#arrow)"/>
   </g>
 
-  <text x="600" y="305" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="16" fill="#5B4A3A">Receipt images stay on local hardware · only validated structured data is recorded in Google Sheets</text>
+  <text x="600" y="305" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="16" fill="#5B4A3A">Receipt images are analysed on local hardware · Gmail and Google Sheets are cloud steps</text>
 </svg>
